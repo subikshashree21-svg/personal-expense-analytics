@@ -1,7 +1,3 @@
-# personal-expense-analytics
-A beginner-friendly data analytics project exploring personal spending patterns using Python.
-# Personal Expense Analytics 📊
-
 ## Project Overview
 This project analyses personal spending patterns using Python. It explores how expenses vary across items, days, time periods, and social contexts.
 
